@@ -57,22 +57,15 @@
 .contact-subtitle{font-size:12px;color:var(--muted);line-height:1.7;margin-bottom:20px}
 .contact-premium-card strong{font-size:clamp(12px,1vw,14px);overflow-wrap:anywhere;color:var(--text)}
 .contact-link{font-size:12px;color:var(--gold);margin-top:auto;padding-top:20px;letter-spacing:.5px}
-.qr-placeholder{margin:7px auto 10px;display:flex;justify-content:center;width:100%}
-.qr-frame{width:88px;height:88px;border:1px dashed rgba(197,164,101,.7);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold);background:rgba(197,164,101,.05)}
-.qr-frame span{font-size:25px;letter-spacing:3px}.qr-frame small{font-size:9px;letter-spacing:2px;margin-top:5px}
-.qr-note{font-size:10px;color:var(--muted);text-align:center;width:100%;line-height:1.6}
 .contact-footnote{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;color:var(--muted);font-size:12px;text-align:center;line-height:1.8}
 .gold-dot{width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
 @media(max-width:900px){.contact-premium-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.contact-premium-grid{grid-template-columns:1fr}.contact-premium-card{min-height:230px}.contact-symbol{margin:18px 0 12px}.contact-heading{margin-bottom:28px}}
 
 
-.feishu-qr-link{display:block;width:min(100%,210px);margin:8px auto 12px;padding:8px;background:#fff;border-radius:12px;box-shadow:0 8px 26px rgba(0,0,0,.18);transition:transform .2s ease,box-shadow .2s ease}
-.feishu-qr-link:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.25)}
-.feishu-qr{display:block;width:100%;height:auto;border-radius:5px}
 .feishu-add-btn{display:inline-flex;align-items:center;justify-content:center;margin:12px auto 0;min-height:42px;padding:12px 20px;border-radius:3px;font-size:12px;letter-spacing:.04em}
-.feishu-card{text-align:center}
-@media(max-width:520px){.feishu-qr-link{width:min(100%,230px)}}
+.feishu-card{align-items:center;text-align:center}
+.feishu-card .contact-subtitle{margin-bottom:8px}
 
 
 /* Brand slogan and manual light/dark mode */
@@ -124,7 +117,6 @@ body[data-theme="light"] .contact-premium-card{background:#fffefa;color:#263746;
 body[data-theme="light"] .contact-premium-card .contact-subtitle{color:#66727c}
 body[data-theme="light"] .footer{background:#e3dfd6;color:#5d6872}
 body[data-theme="light"] .footer a{color:#344654}
-body[data-theme="light"] .feishu-qr-link{background:#fff}
 @media(max-width:900px){.theme-toggle{padding:7px 9px}.theme-label{display:inline}}
 @media(max-width:520px){.theme-toggle{min-height:34px;padding:6px 8px}.theme-label{font-size:11px}.brand-slogan{font-size:14px;margin-bottom:22px}}
 
@@ -535,8 +527,6 @@ body[data-theme="dark"] .contact-premium-card .contact-symbol,
 body[data-theme="dark"] .contact-premium-card .contact-link { color: #ecd5a1 !important; }
 body[data-theme="dark"] .contact-premium-card strong { color: #f0dfba !important; }
 body[data-theme="dark"] .contact-footnote { color: #adb9c3 !important; }
-body[data-theme="dark"] .feishu-qr-link { background: #fff !important; border-color: rgba(234,216,173,.18); }
-body[data-theme="dark"] .feishu-qr { background: #fff; }
 
 /* Footer and branding */
 body[data-theme="dark"] .footer {
@@ -650,13 +640,11 @@ body[data-theme="dark"] .beian-info{color:#aeb9c4}
       </a>
       <div class="contact-premium-card feishu-card">
         <span class="contact-index">04 / DIRECT CONTACT</span><span class="contact-symbol">◈</span>
-        <span class="contact-title">飞书联系人</span><span class="contact-subtitle">扫码添加 · 直接沟通</span>
-        <a class="feishu-qr-link" href="https://www.feishu.cn/invitation/page/add_contact/?token=864v1cc0-b526-4f99-83fa-515cc9dcb467&amp;unique_id=dFSNyxpF-ylx7xIllOqVKA==" target="_blank" rel="noopener noreferrer" aria-label="打开飞书添加联系人页面"><img class="feishu-qr" src="assets/93972253d2ea.jpg" alt="CURTAIN.落幕的飞书联系人二维码" decoding="async" loading="lazy"></a>
-        <span class="qr-note">CURTAIN.落幕 · 世界逸南</span>
-        <a class="btn btn-gold feishu-add-btn" href="https://www.feishu.cn/invitation/page/add_contact/?token=864v1cc0-b526-4f99-83fa-515cc9dcb467&amp;unique_id=dFSNyxpF-ylx7xIllOqVKA==" target="_blank" rel="noopener noreferrer">添加飞书好友 ↗</a>
+        <span class="contact-title">飞书联系人</span><span class="contact-subtitle">添加好友 · 直接沟通</span>
+        <a class="btn btn-gold feishu-add-btn" href="https://www.feishu.cn/invitation/page/add_contact/?token=864v1cc0-b526-4f99-83fa-515cc9dcb467&amp;unique_id=dFSNyxpF-ylx7xIllOqVKA==" target="_blank" rel="noopener noreferrer" aria-label="打开飞书添加联系人页面">添加飞书好友 ↗</a>
       </div>
     </div>
-    <div class="contact-footnote"><span class="gold-dot"></span> 选择对应邮箱即可发起邮件；点击飞书二维码或“添加飞书好友”按钮，可打开飞书联系人页面。</div>
+    <div class="contact-footnote"><span class="gold-dot"></span> 选择对应邮箱即可发起邮件；点击“添加飞书好友”按钮，可前往飞书联系人页面。</div>
   </div>
 </section>
 </main>
